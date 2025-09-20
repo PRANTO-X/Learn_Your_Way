@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Material Symbols Outlined -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="styles/output.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="min-h-screen bg-center bg-cover bg-no-repeat" style="background-image: url('./images/landing_bg.svg');">
+        <div class="max-w-7xl container mx-auto px-6 md:px-14">
+            
+            <h3 class="text-2xl md:text-3xl pt-24 md:pt-36 font-[600] leading-relaxed flex items-center gap-1.5">Learn Your Way <span class="px-2 py-0.5 text-xs font-normal border rounded-full">Experiment</span></h3>
+
+            <div class="flex flex-col md:flex-row items-center gap-6 pb-28 md:pb-44">
+                <div class="">
+                    <div class="mt-12 md:mt-16 space-y-6 md:space-y-8">
+                        <h1 class=" text-4xl  md:text-6xl font-bold leading-tight">
+                            Re-imagining textbooks for every learner
+                        </h1>
+
+                        <h2 class="text-lg md:text-[27px] font-normal">Learn Your Way transforms content into a dynamic and engaging learning experience tailored for you.</h2>
+
+                        <button id="play-btn" class="text-lg font-medium cursor-pointer flex gap-2 items-center"><i class="material-symbols-outlined ">play_circle</i>See how it works</button>
+
+                        <div class="flex gap-3 flex-col sm:flex-row mt-10 md:mt-16">
+                            <button class="bg-primary self-start flex gap-2 items-center px-8 py-5 rounded-full text-lg font-[500] cursor-pointer">
+                                <i class="material-symbols-outlined ">forms_add_on</i>  Waitlist: Upload your PDF 
+                            </button>
+                            <button class="bg-primary/50 self-start border border-primary hover:bg-primary/65 transition duration-200 flex gap-2 items-center px-8 py-5 rounded-full text-lg font-[500] cursor-pointer">
+                                <span class="material-symbols-outlined">menu_book</span>  Try it now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="w-full  sm:w-1/2 lg:w-[30%] xl:w-1/2">
+                    <video loop autoplay class="aspect-square rounded-[40px] w-full">
+                        <source src="videos/demo-short.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="max-w-7xl container mx-auto px-6 md:px-14 mb-18 md:mb-28">
+        <div class="flex justify-center items-center flex-wrap gap-4 mb-12">
+            <button class="filter-btn active px-4 py-2 rounded-full bg-gray-800 text-white font-medium">All</button>
+            <button class="filter-btn">Astronomy</button>
+            <button class="filter-btn">Biology</button>
+            <button class="filter-btn">Chemistry</button>
+            <button class="filter-btn">Computer Science</button>
+            <button class="filter-btn">ELA</button>
+            <button class="filter-btn">Economics</button>
+            <button class="filter-btn">Health</button>
+            <button class="filter-btn">History</button>
+            <button class="filter-btn">Philosophy</button>
+            <button class="filter-btn">Psychology</button>
+            <button class="filter-btn">Sociology</button>
+        </div>
+
+        <div id="card-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 mb-5">
+            
+        </div>
+
+        <p class="text-gray-500 text-center">The content used to demonstrate Learn Your Way is provided by <a class="underline" target="_blank" href="https://openstax.org">OpenStax</a></p>
+    </section>
+
+
+    <section class="max-w-7xl container mx-auto px-6 md:px-14 mb-18 md:mb-28">
+        <div class="bg-primary/20 border border-primary rounded-[80px] md:rounded-full px-6 md:px-32 py-11 flex flex-col text-center items-center justify-center">
+            <h2 class="text-3xl md:text-4xl font-[400]">Cutting-edge AI x Pedagogy</h2>
+            <p class="text-sm md:text-2xl my-6 w-full">Learn Your Way demonstrates what's possible when we combine Google's cutting edge AI research with effective learning science. Developed in collaboration with pedagogy experts, it's backed by research to drive quality and efficacy for every learner. </p>
+            <a class="bg-primary flex gap-2 items-center px-8 py-4 rounded-full text-lg font-medium cursor-pointer" href="https://services.google.com/fh/files/misc/ai_augmented_textbook_final.pdf">Read Our Tech Report</a>
+        </div>
+    </section>
+
+    <footer class="px-6 md:px-14 mb-8 flex justify-between items-center">
+        <h2 class="text-3xl font-medium">Google</h2>
+        <p class="text-sm">Privacy & Terms</p>
+    </footer>
+
+
+    <div class="video-modal hidden fixed inset-0 bg-black/50 flex justify-center items-center px-4">
+        <div class="max-w-[960px] relative border border-primary rounded-[40px] overflow-hidden">
+            <video controls class="aspect-video w-full object-cover">
+                <source src="videos/xplain-demo.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+    </div>
+
+    <script src="js/main.js" defer></script>
+</body>
+</html>

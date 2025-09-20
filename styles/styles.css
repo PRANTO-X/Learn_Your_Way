@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+body{
+    font-family: "Roboto", sans-serif;
+}
+
+@theme{
+    --color-primary: #ff9064;
+    --breakpoint-md: 769px;
+}
+
+@layer components{
+    .filter-btn{
+        @apply bg-gray-200 hover:bg-gray-300 transition duration-300 text-gray-500 self-start flex gap-2 items-center px-7 py-3 rounded-full text-lg font-[500] cursor-pointer;
+    }
+
+    .filter-btn.active{
+        @apply bg-gray-700 text-white hover:bg-gray-700;
+    }
+}
